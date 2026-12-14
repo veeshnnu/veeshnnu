@@ -74,12 +74,6 @@ I enjoy experimenting with AI, developing software, solving problems, and contin
 
 ---
 
-## 🐍 Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/veeshnnu/veeshnnu/output/github-contribution-grid-snake-dark.svg)
-
----
-
 ## 📚 Currently Learning
 
 - Advanced Python
