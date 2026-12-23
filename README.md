@@ -1,69 +1,54 @@
 # Hey, I'm Vishnujith PP 👋
 
-### Aspiring AI Engineer | Software Developer | Computer Science Undergraduate
+### B.Tech CSE Student (KTU '28) | AI & Machine Learning | Flutter | Python
 
 📄 [Download my CV](Vishnujith-PP-CV.pdf) | 🌐 [My Portfolio](https://veeshnnu.github.io/)
 
+I'm a Computer Science student at Sree Narayana Guru College of Engineering & Technology, Kerala. I like building practical things — apps and AI tools that solve a real problem, not just demos.
 
-I'm a Computer Science undergraduate passionate about building practical technology, exploring Artificial Intelligence, and turning ideas into real-world applications.
-
-I enjoy experimenting with AI, developing software, solving problems, and continuously expanding my technical knowledge.
-
-- 🎓 B.Tech Computer Science & Engineering — SNGCET
-- 🤖 Interested in AI Engineering, Machine Learning & Generative AI
-- 📱 Exploring Mobile App Development with Flutter
-- 💻 Interested in Software Development and Backend Engineering
-- 🚀 Building projects and learning by doing
+- 🎓 B.Tech Computer Science & Engineering, KTU — graduating 2028
+- 💼 Flutter Intern at PACE LAB, Kochi (Jun–Jul 2026)
+- 🤖 Interested in AI, LLMs, and backend development
+- 📱 Building mobile apps with Flutter
+- 🔭 Currently learning backend development and DSA
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🚀 Projects
 
-### Programming Languages
+### 🥛 MilkMate — Smart Milk Delivery & Management System
+Local milk vendors in my area still manage customers and bills in notebooks. I built MilkMate to make that digital.
+
+- Seller and customer roles
+- Customer management, daily delivery tracking
+- Monthly billing and payment tracking
+- Built with Flutter and Dart; Firebase integration in progress
+
+### 🤖 [NOVA — Local AI Chatbot](https://github.com/veeshnnu/NOVA-Local-AI-Chatbot)
+A chatbot that runs fully on my own machine using Ollama and Llama — no data leaves the laptop.
+
+- Conversation history, so follow-up questions work
+- PDF question answering: load a document with `/load` and ask questions from it (local RAG with embeddings)
+- Built with Python and Ollama
+
+### 💡 Smart Street Light System
+A microcontroller-based project that automates street lighting using sensors, so lights respond to conditions instead of running all the time.
+
+---
+
+## 🛠️ Tech Stack
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Mobile App Development
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Web Technologies
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### AI & Machine Learning
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-
-### Version Control & Development Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-
-### Computer Science
-- Database Management Systems (DBMS)
-- Data Structures & Algorithms (Learning)
-- Programming Fundamentals
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 AI Chatbot
-- Basic AI chatbot built using Ollama and Generative AI.
-- Explored local LLM integration and conversational AI.
-
-### 💡 Smart Street Light System
-- Microcontroller-based automation project.
-- Explores intelligent lighting and embedded systems.
-
-### 🥛 MilkMate — In Development
-- Flutter-based milk delivery management application.
-- Customer management and daily delivery tracking.
-- Milk-ready notifications.
-- Daily milk records and monthly billing management.
 
 ---
 
@@ -73,40 +58,9 @@ I enjoy experimenting with AI, developing software, solving problems, and contin
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veeshnnu&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=veeshnnu&theme=tokyonight&hide_border=true)
-
----
-
-## 📚 Currently Learning
-
-- Advanced Python
-- Flutter & Dart
-- Machine Learning
-- Data Structures & Algorithms
-- Backend Development
-- Generative AI and LLM Applications
-
----
-
-## 🎯 Goals
-
-- Become a skilled AI Engineer.
-- Build real-world AI-powered applications.
-- Strengthen software engineering fundamentals.
-- Contribute to open-source projects.
-- Create technology that solves practical problems.
-
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veeshnnu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnujith-pp-211a76340/)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=veeshnnu&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
-
-### 💭 My Philosophy
-
-*Learn continuously. Build consistently. Innovate fearlessly.* 🚀
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veeshnnu)
