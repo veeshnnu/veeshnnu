@@ -2,7 +2,7 @@
 
 ### Aspiring AI Engineer | Software Developer | Computer Science Undergraduate
 
-📄 [Download my CV](Vishnujith-PP-CV.pdf)
+📄 [Download my CV](Vishnujith-PP-CV.pdf) | 🌐 [My Portfolio](https://veeshnnu.github.io/)
 
 
 I'm a Computer Science undergraduate passionate about building practical technology, exploring Artificial Intelligence, and turning ideas into real-world applications.
